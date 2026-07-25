@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Two Player Quiz Game</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #4facfe, #00f2fe);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .quiz-container {
+      background: white;
+      width: 500px;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      text-align: center;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    .player-turn {
+      font-size: 20px;
+      margin-bottom: 15px;
+      color: #0077cc;
+      font-weight: bold;
+    }
+
+    .question {
+      font-size: 22px;
+      margin: 20px 0;
+    }
+
+    .options button {
+      display: block;
+      width: 100%;
+      margin: 10px 0;
+      padding: 12px;
+      border: none;
+      background: #0077cc;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .options button:hover {
+      background: #005fa3;
+    }
+
+    .scoreboard {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .result {
+      margin-top: 20px;
+      font-size: 22px;
+      color: green;
+      font-weight: bold;
+    }
+
+    .restart-btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      background: #28a745;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      display: none;
+    }
+
+    .restart-btn:hover {
+      background: #1e7e34;
+    }
+  </style>
+</head>
+<body>
+
+<div class="quiz-container">
+  <h1>🎯 Two Player Quiz Game</h1>
+
+  <div class="player-turn" id="playerTurn"></div>
+
+  <div class="question" id="question"></div>
+
+  <div class="options" id="options"></div>
+
+  <div class="scoreboard">
+    <div>Player 1: <span id="score1">0</span></div>
+    <div>Player 2: <span id="score2">0</span></div>
+  </div>
+
+  <div class="result" id="result"></div>
+
+  <button class="restart-btn" id="restartBtn" onclick="restartGame()">
+    Restart Game
+  </button>
+</div>
+
+<script>
+  const quizData = [
+    {
+      question: "What is the capital of France?",
+      options: ["London", "Berlin", "Paris", "Madrid"],
+      answer: "Paris"
+    },
+    {
+      question: "Which planet is known as the Red Planet?",
+      options: ["Mars", "Venus", "Jupiter", "Saturn"],
+      answer: "Mars"
+    },
+    {
+      question: "Who wrote 'Hamlet'?",
+      options: ["Charles Dickens", "William Shakespeare", "Mark Twain", "Leo Tolstoy"],
+      answer: "William Shakespeare"
+    },
+    {
+      question: "What is 5 × 6?",
+      options: ["25", "30", "35", "40"],
+      answer: "30"
+    },
+    {
+      question: "Which language runs in the browser?",
+      options: ["Python", "Java", "C++", "JavaScript"],
+      answer: "JavaScript"
+    }
+  ];
+
+  let currentQuestion = 0;
+  let currentPlayer = 1;
+  let score1 = 0;
+  let score2 = 0;
+
+  const questionEl = document.getElementById("question");
+  const optionsEl = document.getElementById("options");
+  const playerTurnEl = document.getElementById("playerTurn");
+  const score1El = document.getElementById("score1");
+  const score2El = document.getElementById("score2");
+  const resultEl = document.getElementById("result");
+  const restartBtn = document.getElementById("restartBtn");
+
+  function loadQuestion() {
+    if (currentQuestion >= quizData.length) {
+      endGame();
+      return;
+    }
+
+    const quiz = quizData[currentQuestion];
+
+    playerTurnEl.textContent = Player ${currentPlayer}'s Turn;
+
+    questionEl.textContent = quiz.question;
+
+    optionsEl.innerHTML = "";
+
+    quiz.options.forEach(option => {
+      const button = document.createElement("button");
+      button.textContent = option;
+
+      button.onclick = () => checkAnswer(option);
+
+      optionsEl.appendChild(button);
+    });
+  }
+
+  function checkAnswer(selectedOption) {
+    const correctAnswer = quizData[currentQuestion].answer;
+
+    if (selectedOption === correctAnswer) {
+      if (currentPlayer === 1) {
+        score1++;
+        score1El.textContent = score1;
+      } else {
+        score2++;
+        score2El.textContent = score2;
+      }
+    }
+
+    currentQuestion++;
+
+    // Alternate players
+    currentPlayer = currentPlayer === 1 ? 2 : 1;
+
+    loadQuestion();
+  }
+
+  function endGame() {
+    questionEl.textContent = "Quiz Completed!";
+    optionsEl.innerHTML = "";
+    playerTurnEl.textContent = "";
+
+    if (score1 > score2) {
+      resultEl.textContent = "🏆 Player 1 Wins!";
+    } else if (score2 > score1) {
+      resultEl.textContent = "🏆 Player 2 Wins!";
+    } else {
+      resultEl.textContent = "🤝 It's a Tie!";
+    }
+
+    restartBtn.style.display = "inline-block";
+  }
+
+  function restartGame() {
+    currentQuestion = 0;
+    currentPlayer = 1;
+    score1 = 0;
+    score2 = 0;
+
+    score1El.textContent = "0";
+    score2El.textContent = "0";
+
+    resultEl.textContent = "";
+    restartBtn.style.display = "none";
+
+    loadQuestion();
+  }
+
+  loadQuestion();
+</script>
+
+</body>
+</html>

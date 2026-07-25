@@ -1,0 +1,137 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    font-family: sans-serif;
+    text-align: center;
+    background-color: lightgray;
+}
+header{
+    font-size: 80px;
+    background: linear-gradient(45deg,lightblue,white);
+    padding:20px;
+    text-shadow: 2px 3px 5px pink;
+    font-weight: bold;
+    color:blue;
+}
+nav{
+    
+    background:linear-gradient(45deg,pink,white);
+    padding: 10px;
+}
+nav a{
+    text-decoration: none;
+    font-size: 22px;
+    color: black;
+    padding:10px;
+
+}
+nav a:hover{
+    background-color: skyblue;
+    color:whitesmoke;
+}
+.c1{
+    text-align: left;
+    padding-left: 20px;
+    margin-top: 20px;  
+    margin-bottom: 10px;  
+}
+.home{
+    border:2px solid black;
+    width:1500px;
+    height:470px;
+    margin-left: 8px;
+    border-radius: 10px;
+    background:linear-gradient(45deg,lightblue,seagreen,orange);
+
+}
+.home img{
+    text-align: left;
+}
+.div{
+    font-size: 19px;
+    padding:10px;
+}
+ul{
+    list-style-type: circle;
+}
+.inter{
+
+     border:2px solid gray;
+    width:1480px;
+    height:2040px;
+    margin-left: 8px;
+    border-radius: 10px;
+    font-family: 20px;
+    position:relative;
+    padding:10px;
+    background: linear-gradient(45deg,yellow,skyblue,gray);
+}
+.btn{
+    margin-top: 10px;
+    font-size: 20px;
+    border:2px solid black;
+    padding: 5px;
+    border-radius: 5px;
+}
+.btn:hover{
+    background-color: aqua;
+    color:black;
+    transform: scale(1.2);
+}
+
+.polytechnic{
+
+     border:2px solid gray;
+    width:1480px;
+    height:2000px;
+    margin-left: 8px;
+    border-radius: 10px;
+    font-family: 20px;
+    position:relative;
+    padding:10px;
+    background: linear-gradient(45deg,pink,lightgray,skyblue);
+}
+.p{
+    font-size: 20px;
+    text-align: left;
+}
+.btech{
+         border:2px solid gray;
+    width:1480px;
+    height:2250px;
+    margin-left: 8px;
+    border-radius: 10px;
+    font-family: 20px;
+    position:relative;
+    padding:10px;
+    background: linear-gradient(45deg,orange,white,skyblue);
+    margin-top: 20px;
+}
+.b{
+    font-size: 20px;
+    text-align: left;
+    position:relative;
+    left:25px;
+}
+h1{
+    color:red;
+}
+h1:hover{
+    color:white;
+}
+h3{
+    color:blueviolet;
+}
+h4{
+    color:chartreuse;
+}
+.main-footer{
+    background-color: gray;
+    padding:50px;
+    font-size:20px;
+    
+
+    color:white
+}

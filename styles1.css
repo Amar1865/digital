@@ -1,0 +1,364 @@
+*{
+    border:0;
+    margin:0
+}
+body{
+    font-family: sans-serif;
+    text-align: center;
+    
+
+}
+header{
+    background: linear-gradient(45deg,black,gray);
+    
+ 
+}
+nav{
+    background-color:gray;
+    font-size:20px;  
+}
+nav a{
+    text-decoration: none;
+    padding:10px;
+    display:inline-block;
+    color:skyblue;
+    border:10px;
+    text-shadow: 10 10 10 red;
+    
+}
+nav a:hover{
+    background-color: springgreen;
+    color:whitesmoke
+}
+.p{
+    font-size: 18px;
+    background-color: aquamarine;
+    padding:10px;
+}
+.p:hover{
+    background-color: blueviolet;
+    color:white;
+}
+.movable-image{
+    transition:trasform 0.3s ease;
+}
+.movable-image:hover{
+    transform:translate(20px,-10px);
+}
+.image1-section{
+    font-size: 8px;
+}
+.image2-section{
+    border:120px;
+    background-color:skyblue;
+    border-radius: 50px;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+.image2-section h2{
+    text-align: left;
+    position:relative;
+    left:40px;
+    top:20px;
+    margin-bottom: 30px;
+    
+    color:black;
+    width:280px;
+
+}
+.image2-section figure{
+    box-shadow: 0 0 10px gray;
+
+    display:inline-block;
+    background-color: lightgrey;
+
+    
+
+}
+.image2-section figure img{
+     
+     padding:20px;
+     margin:10px;
+   
+    
+}
+.image2-section figure p{
+    font-size:10px;
+}
+.image3-section h2{
+    text-align: left;
+    position:relative;
+    left:40px;
+    top:20px;
+    margin-bottom: 30px;
+
+    color:black;
+    
+
+}
+.image3-section figure{
+    box-shadow: 0 0 10px gray;
+
+    display:inline-block;
+    background-color: white;
+    
+
+}
+.image3-section figure img{
+     
+     padding:20px;
+     margin:10px;
+   
+    
+}
+.image3-section figure p{
+    font-size:16px;
+}
+.image4-section{
+    border:120px;
+   background: linear-gradient(45deg,lightgrey,yellow);
+    border-radius: 50px;
+    margin-bottom: 20px;
+    padding: 10px;
+    margin-top:20px;
+}
+.image4-section h2{
+    text-align: left;
+    position:relative;
+    left:40px;
+    top:20px;
+    margin-bottom: 30px;
+  
+    color:black;
+    width:280px;
+
+}
+.image4-section figure{
+    box-shadow: 0 0 10px gray;
+
+    display:inline-block;
+    background-color: lightgrey;
+
+    
+
+}
+.image4-section figure img{
+     
+     padding:20px;
+     margin:10px;
+   
+    
+}
+.image4-section figure p{
+    font-size:10px;
+}
+.image5-section{
+    border:120px;
+   background-color: skyblue;
+    border-radius: 50px;
+    margin-bottom: 20px;
+    padding: 10px;
+    margin-top:20px;
+}
+.image5-section h2{
+    text-align: left;
+    position:relative;
+    left:40px;
+    top:20px;
+    margin-bottom: 30px;
+    
+    color:black;
+    width:280px;
+
+}
+.image5-section figure{
+    box-shadow: 0 0 10px gray;
+
+    display:inline-block;
+    background-color: lightgray;
+
+    
+
+}
+.image5-section figure img{
+     
+     padding:20px;
+     margin:10px;
+   
+    
+}
+.image5-section figure p{
+    font-size:12px;
+}
+.div{
+    position:relative;
+    left:75px;
+    top:10px;
+}
+.image6-section{
+    border:120px;
+   background-color: skyblue;
+    margin-bottom: 20px;
+    padding: 10px;
+    margin-top:20px;
+    float:left;
+}
+.image6-section h2{
+    text-align: left;
+    position:relative;
+    left:40px;
+    top:20px;
+    margin-bottom: 30px;
+    
+    color:black;
+    width:280px;
+
+}
+.image6-section figure{
+    box-shadow: 0 0 10px gray;
+
+    border-radius: 20px;
+    background-color: lightgray;
+
+    
+
+}
+.image6-section figure img{
+     
+     padding:20px;
+     margin:20px;
+   
+    
+}
+.image6-section figure p{
+    font-size:12px;
+}
+.image7-section{
+    border:120px;
+   background-color: skyblue;
+    margin-bottom: 20px;
+    padding: 10px;
+    margin-top:20px;
+    float:left;
+}
+.image7-section h2{
+    text-align: left;
+    position:relative;
+    left:40px;
+    top:20px;
+    margin-bottom: 30px;
+    
+    color:black;
+    width:280px;
+
+}
+.image7-section figure{
+    box-shadow: 0 0 10px gray;
+
+    border-radius: 20px;
+    background-color: lightgray;
+
+    
+
+}
+.image7-section figure img{
+     
+     padding:20px;
+     margin:20px;
+   
+    
+}
+.image7-section figure p{
+    font-size:12px;
+}
+
+.image8-section{
+    border:120px;
+   background-color: skyblue;
+    margin-bottom: 20px;
+    padding: 10px;
+    margin-top:20px;
+    float:left;
+}
+.image8-section h2{
+    text-align: left;
+    position:relative;
+    left:40px;
+    top:20px;
+    margin-bottom: 30px;
+    
+    color:black;
+    width:280px;
+
+}
+.image8-section figure{
+    box-shadow: 0 0 10px gray;
+
+    border-radius: 20px;
+    background-color: lightgray;
+
+    
+
+}
+.image8-section figure img{
+     
+     padding:20px;
+     margin:20px;
+   
+    
+}
+.image8-section figure p{
+    font-size:12px;
+}
+.image9-section{
+    border:120px;
+   background-color: skyblue;
+    margin-bottom: 20px;
+    padding: 10px;
+    margin-top:20px;
+    float:left;
+}
+.image9-section h2{
+    text-align: left;
+    position:relative;
+    left:40px;
+    top:20px;
+    margin-bottom: 30px;
+    
+    color:black;
+    width:280px;
+
+}
+.image9-section figure{
+    box-shadow: 0 0 10px gray;
+
+    border-radius: 20px;
+    background-color: lightgray;
+
+    
+
+}
+.image9-section figure img{
+     
+     padding:20px;
+     margin:20px;
+   
+    
+}
+.image9-section figure p{
+    font-size:12px;
+}
+
+.main-footer{
+    background-color: gray;
+    padding:100px;
+    font-size:20px;
+    margin-top:20px;
+    
+
+    color:white;
+    clear:both;
+}
+.f{
+    
+}

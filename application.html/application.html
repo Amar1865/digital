@@ -1,0 +1,106 @@
+<html>
+<head>
+    <title>Blessy Quiz</title>
+    <script>
+        function checkAnswers() {
+
+            var correctAnswers = [
+                "pacific ocean",
+                "japan",
+                "australia",
+                "lotus",
+                "france",
+                "nile",
+                "peacock",
+                "godavari",
+                "saturn",
+                "jagdeep dhankhar"
+            ];
+
+            var userAnswers = [
+                document.getElementById("q1").value.toLowerCase(),
+                document.getElementById("q2").value.toLowerCase(),
+                document.getElementById("q3").value.toLowerCase(),
+                document.getElementById("q4").value.toLowerCase(),
+                document.getElementById("q5").value.toLowerCase(),
+                document.getElementById("q6").value.toLowerCase(),
+                document.getElementById("q7").value.toLowerCase(),
+                document.getElementById("q8").value.toLowerCase(),
+                document.getElementById("q9").value.toLowerCase(),
+                document.getElementById("q10").value.toLowerCase()
+            ];
+
+            var correct = 0;
+            var wrong = 0;
+
+            for(var i=0; i<correctAnswers.length; i++)
+            {
+                if(userAnswers[i] == correctAnswers[i])
+                {
+                    correct++;
+                }
+                else
+                {
+                    wrong++;
+                }
+            }
+
+            alert(
+                "Correct Answers : " + correct +
+                "\nWrong Answers : " + wrong
+            );
+            alert("Thank You Blessy For Attending The Quiz");
+        }
+    </script>
+</head>
+
+<body bgcolor="lightblue">
+
+<h1>
+<font color="red">
+<marquee>Welcome to Blessy Quiz</marquee>
+</font>
+</h1>
+
+<center>
+<h1>This Quiz is very interesting</h1>
+</center>
+
+<h2>1. Which is the largest ocean in the world?</h2>
+<input type="text" id="q1">
+
+<h2>2. Which country is called the Land of the Rising Sun?</h2>
+<input type="text" id="q2">
+
+<h2>3. Which is the smallest continent?</h2>
+<input type="text" id="q3">
+
+<h2>4. What is the national flower of India?</h2>
+<input type="text" id="q4">
+
+<h2>5. Which country is famous for the Eiffel Tower?</h2>
+<input type="text" id="q5">
+
+<h2>6. Which is the longest river in the world?</h2>
+<input type="text" id="q6">
+
+<h2>7. What is the national bird of India?</h2>
+<input type="text" id="q7">
+
+<h2>8. Which river is known as the Ganga of the South?</h2>
+<input type="text" id="q8">
+
+<h2>9. Which planet has the most moons?</h2>
+<input type="text" id="q9">
+
+<h2>10. Who is the present Vice President of India?</h2>
+<input type="text" id="q10">
+
+<br><br>
+
+<center>
+<input type="button" value="Submit" onclick="checkAnswers()">
+</center>
+
+</body>
+</html>

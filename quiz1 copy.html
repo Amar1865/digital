@@ -1,0 +1,131 @@
+```html
+<html>
+<head>
+    <title>Blessy Quiz</title>
+
+    <script>
+        function checkAnswers()
+        {
+            var answers = [
+                "pacific ocean",
+                "japan",
+                "australia",
+                "lotus",
+                "france",
+                "nile",
+                "peacock",
+                "godavari",
+                "saturn",
+                "radhakrishnan"
+            ];
+
+            var userAnswers = [
+                document.getElementById("q1").value.toLowerCase(),
+                document.getElementById("q2").value.toLowerCase(),
+                document.getElementById("q3").value.toLowerCase(),
+                document.getElementById("q4").value.toLowerCase(),
+                document.getElementById("q5").value.toLowerCase(),
+                document.getElementById("q6").value.toLowerCase(),
+                document.getElementById("q7").value.toLowerCase(),
+                document.getElementById("q8").value.toLowerCase(),
+                document.getElementById("q9").value.toLowerCase(),
+                document.getElementById("q10").value.toLowerCase()
+            ];
+
+            var correct = 0;
+            var wrong = 0;
+
+            for(var i = 0; i < answers.length; i++)
+            {
+                if(userAnswers[i] == answers[i])
+                {
+                    correct++;
+                }
+                else
+                {
+                    wrong++;
+                }
+            }
+
+            var newWindow = window.open("", "_blank", "width=500,height=400");
+
+            newWindow.document.write(`
+                <html>
+                <head>
+                    <title>Quiz Result</title>
+                </head>
+
+                <body bgcolor="lightyellow">
+
+                    <center>
+
+                        <h1>Quiz Result</h1>
+
+                        <h2>Correct Answers : ` + correct + `</h2>
+
+                        <h2>Wrong Answers : ` + wrong + `</h2>
+
+                        <h1 style="color:green;">
+                            Thank You For Attending The Quiz
+                        </h1>
+
+                    </center>
+
+                </body>
+                </html>
+            `);
+        }
+    </script>
+</head>
+
+<body bgcolor="grey">
+
+    <h1>
+        <font color="red">
+            <marquee>Welcome to Blessy Quiz</marquee>
+        </font>
+    </h1>
+
+    <center>
+        <h1>This Quiz is very interesting</h1>
+    </center>
+
+    <h3>1. Which is the largest ocean in the world?</h3>
+    <input type="text" id="q1">
+
+    <h3>2. Which country is called the Land of the Rising Sun?</h3>
+    <input type="text" id="q2">
+
+    <h3>3. Which is the smallest continent?</h3>
+    <input type="text" id="q3">
+
+    <h3>4. What is the national flower of India?</h3>
+    <input type="text" id="q4">
+
+    <h3>5. Which country is famous for the Eiffel Tower?</h3>
+    <input type="text" id="q5">
+
+    <h3>6. Which is the longest river in the world?</h3>
+    <input type="text" id="q6">
+
+    <h3>7. What is the national bird of India?</h3>
+    <input type="text" id="q7">
+
+    <h3>8. Which river is known as the Ganga of the South?</h3>
+    <input type="text" id="q8">
+
+    <h3>9. Which planet has the most moons?</h3>
+    <input type="text" id="q9">
+
+    <h3>10. Who is the present Vice President of India?</h3>
+    <input type="text" id="q10">
+
+    <br><br>
+
+    <center>
+        <input type="button" value="Submit" onclick="checkAnswers()">
+    </center>
+
+</body>
+</html>
+```
